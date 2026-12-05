@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Установка Windows 11 и Windows 10</title>
+  <meta name="description" content="Установка и настройка Windows 11 и Windows 10: помощь с драйверами, обновлениями и подготовкой компьютера к работе.">
+  <style>
+    :root{--bg:#0b1020;--panel:#141d35;--text:#f7f8ff;--muted:#b9c3dc;--a:#6ee7f9;--b:#a78bfa;--c:#fb7185}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 12% 8%,#263c72 0,transparent 34%),radial-gradient(circle at 90% 30%,#512b68 0,transparent 30%),var(--bg);color:var(--text);line-height:1.6}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .logo{font-weight:900;letter-spacing:.4px}.logo span{color:var(--a)}
+    nav{display:flex;gap:22px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{color:var(--muted);font-size:14px}
+    nav a:hover{color:white}
+    .hero{padding:72px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}
+    .tag{display:inline-block;padding:7px 13px;border:1px solid #ffffff2b;border-radius:99px;color:#d9e7ff;background:#ffffff0b;font-size:13px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.04;letter-spacing:-2px;margin:20px 0}
+    h1 .grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:620px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:13px;font-weight:800;background:linear-gradient(100deg,#43d9ef,#9c8bff);color:#101629;box-shadow:0 10px 30px #4dd8f333}
+    .btn.secondary{background:#ffffff10;color:white;border:1px solid #ffffff2b;box-shadow:none}
+    .visual{min-height:320px;border:1px solid #ffffff24;border-radius:28px;background:linear-gradient(145deg,#ffffff16,#ffffff05);display:grid;place-items:center;position:relative;overflow:hidden;padding:28px}
+    .orb{position:absolute;width:230px;height:230px;border-radius:50%;background:linear-gradient(135deg,#50e5f4,#9b83ff 55%,#fb7185);filter:blur(1px);opacity:.85}
+    .window{position:relative;width:min(100%,340px);aspect-ratio:1.25;background:#111b31dd;border:1px solid #ffffff55;border-radius:18px;box-shadow:0 25px 65px #0008;display:grid;place-items:center;backdrop-filter:blur(10px)}
+    .winmark{width:118px;height:90px;display:grid;grid-template-columns:1fr 1fr;gap:7px;transform:perspective(220px) rotateY(-12deg)}
+    .winmark i{display:block;background:linear-gradient(135deg,#65e8ff,#668bff);border-radius:3px}
+    .window small{position:absolute;bottom:22px;color:#dce7ff;letter-spacing:2px}
+    section{padding:42px 0}
+    .section-title{font-size:clamp(27px,4vw,39px);margin:0 0 10px;letter-spacing:-1px}
+    .sub{color:var(--muted);margin:0 0 25px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:23px;border:1px solid #ffffff1c;background:linear-gradient(145deg,#ffffff10,#ffffff06);border-radius:20px}
+    .ico{font-size:27px;margin-bottom:12px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+    .step{padding:20px;border-radius:18px;background:#ffffff0b;border:1px solid #ffffff1a}
+    .num{color:var(--a);font-weight:900;font-size:13px;letter-spacing:1px}
+    .step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:15px}
+    .notice{border-left:3px solid var(--a);padding:13px 17px;background:#ffffff09;color:var(--muted);border-radius:0 12px 12px 0;font-size:14px;margin-top:22px}
+    .contact{padding:30px;border-radius:24px;background:linear-gradient(110deg,#3b9eb6,#7064c8 60%,#a64c83);display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .contact h2{margin:0 0 7px;font-size:30px}.contact p{margin:0;color:#f0f3ff}
+    footer{padding:30px 0 40px;color:#8f9bb7;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:48px 0}.visual{min-height:250px}.cards,.steps{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="logo">PC<span>•</span>HELP</div>
+    <nav><a href="#services">Услуги</a><a href="#process">Как работаю</a><a href="#contact">Контакты</a></nav>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <div>
+        <span class="tag">Установка и настройка Windows</span>
+        <h1>Ваш компьютер.<br><span class="grad">Новая жизнь.</span></h1>
+        <p class="lead">Помощь с установкой Windows 11 и Windows 10, первоначальной настройкой системы и подготовкой компьютера к комфортной работе.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Связаться со мной</a>
+          <a class="btn secondary" href="#services">Посмотреть услуги</a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Иллюстрация окна компьютера">
+        <div class="orb"></div>
+        <div class="window"><div class="winmark"><i></i><i></i><i></i><i></i></div><small>READY TO WORK</small></div>
+      </div>
+    </div>
+
+    <section class="wrap" id="services">
+      <h2 class="section-title">Чем могу помочь</h2>
+      <p class="sub">Основные услуги по установке и настройке операционной системы.</p>
+      <div class="cards">
+        <article class="card"><div class="ico">💻</div><h3>Установка Windows</h3><p>Установка Windows 11 или Windows 10 с учётом возможностей и совместимости вашего устройства.</p><p style="margin-top:14px;color:#6ee7f9;font-size:23px;font-weight:900">800 ₽</p></article>
+        <article class="card"><div class="ico">📄</div><h3>Установка Office</h3><p>Помощь с установкой пакета Microsoft Office для работы с документами, таблицами и презентациями.</p><p style="margin-top:14px;color:#6ee7f9;font-size:23px;font-weight:900">300 ₽</p></article>
+        <article class="card"><div class="ico">🛠️</div><h3>Настройка системы</h3><p>Первичная настройка Windows, проверка обновлений и помощь с установкой необходимых драйверов.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap" id="process">
+      <h2 class="section-title">Всё просто и понятно</h2>
+      <p class="sub">Перед началом обсудим задачу и согласуем детали.</p>
+      <div class="steps">
+        <article class="step"><div class="num">ШАГ 01</div><h3>Обсуждаем задачу</h3><p>Вы рассказываете о компьютере и о том, что требуется установить или настроить.</p></article>
+        <article class="step"><div class="num">ШАГ 02</div><h3>Согласуем работу</h3><p>Уточняем совместимость, сроки и стоимость до начала выполнения.</p></article>
+        <article class="step"><div class="num">ШАГ 03</div><h3>Проверяем результат</h3><p>После настройки проверяем запуск системы и основные функции вместе с вами.</p></article>
+      </div>
+      <div class="notice">Важно: перед переустановкой сохраните важные файлы. Установка системы может удалить данные с выбранного диска. Windows 10 больше не получает стандартные бесплатные обновления безопасности от Microsoft; если устройство совместимо, рассмотрите Windows 11.</div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <div class="contact">
+        <div><h2>Нужна помощь с Windows?</h2><p>Напишите мне — обсудим вашу задачу и подберём подходящий вариант.</p></div>
+        <a class="btn secondary" href="tel:+79500873117">Позвонить: 8 950 087-31-17</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© 2026 PC•HELP</span><span>Установка и настройка Windows 11 / Windows 10</span></footer>
+</body>
+</html>
